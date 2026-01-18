@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+livekit-agents>=0.8.0
+livekit-plugins-openai
+livekit-plugins-silero
+python-dotenv
+openai
+numpy
+requests
+arize-phoenix
+openinference-instrumentation-openai
